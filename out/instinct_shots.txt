@@ -1,0 +1,93 @@
+=== INSTINCT · تحريك اللقطات · الحلقة 1 ===
+لكل لقطة: ارفع صورة اللقطة من Muse ثم الصق سطر الحركة بتاعها.
+
+GLOBAL MOTION LOCK:
+Only animate what the script says. Micro-motion only: breathing, blink, head turn, hand gesture, lip movement.
+24fps, subtle handheld micro-shake, light film grain, natural room tone. No zoom, no new characters, no morphing faces.
+If there is a dialogue line: lips move in sync with that line only. Keep the face identical to the input keyframe.
+
+======================================================================
+
+--- SCENE 1 · 00:00–00:15 ---
+[e01_s01] 5s | keyframe: e01_s01.png | motion: Amir stands behind Layla, arms wrapped slowly around her waist, his chest against her back | no dialogue, breath and room tone only | 24fps, micro-shake, grain, 50mm, camera almost static
+
+[e01_s02] 5s | keyframe: e01_s02.png | motion: Amir brings his lips close to Layla's ear and whispers | dialogue (ar-EG): «بحبك أوي... تعرفي؟» — lip-sync on this line only | 24fps, micro-shake, grain, 85mm, camera almost static
+
+[e01_s03] 5s | keyframe: e01_s03.png | motion: Layla stands with half-closed eyes and a small smile | no dialogue, breath and room tone only | 24fps, micro-shake, grain, 85mm, camera almost static
+
+--- SCENE 2 · 00:15–00:30 ---
+[e01_s04] 5s | keyframe: e01_s04.png | motion: Layla turns her face toward him while he looks into her eyes | no dialogue, breath and room tone only | 24fps, micro-shake, grain, 50mm, camera almost static
+
+[e01_s05] 5s | keyframe: e01_s05.png | motion: a first slow kiss, faces very close | no dialogue, breath and room tone only | 24fps, micro-shake, grain, 85mm, camera almost static
+
+[e01_s06] 5s | keyframe: e01_s06.png | motion: Layla's hand on Amir's neck, his hand on her back | no dialogue, breath and room tone only | 24fps, micro-shake, grain, 50mm, camera almost static
+
+--- SCENE 3 · 00:30–00:45 ---
+[e01_s07] 5s | keyframe: e01_s07.png | motion: Amir's hands moving along her waist over the satin, she leans back into him | no dialogue, breath and room tone only | 24fps, micro-shake, grain, 50mm, camera almost static
+
+[e01_s08] 5s | keyframe: e01_s08.png | motion: Layla laughs a soft laugh, head tilted back | dialogue (ar-EG): «استنى بس...» — lip-sync on this line only | 24fps, micro-shake, grain, 85mm, camera almost static
+
+[e01_s09] 5s | keyframe: e01_s09.png | motion: Amir looks at her with a wide smile | no dialogue, breath and room tone only | 24fps, micro-shake, grain, 85mm, camera almost static
+
+--- SCENE 4 · 00:45–01:00 ---
+[e01_s10] 5s | keyframe: e01_s10.png | motion: both fall onto the bed from standing, the sheets move around them | no dialogue, breath and room tone only | 24fps, micro-shake, grain, 35mm, camera almost static
+
+[e01_s11] 5s | keyframe: e01_s11.png | motion: Amir above Layla, propped on his forearm, his face close to hers | no dialogue, breath and room tone only | 24fps, micro-shake, grain, 50mm, camera almost static
+
+[e01_s12] 5s | keyframe: e01_s12.png | motion: Layla's hair spread on the pillow, she looks up into his eyes | no dialogue, breath and room tone only | 24fps, micro-shake, grain, 50mm, camera almost static
+
+--- SCENE 5 · 01:00–01:15 ---
+[e01_s13] 5s | keyframe: e01_s13.png | motion: Layla looks into his eyes and her lips form the word | dialogue (ar-EG): «بحبك.» — lip-sync on this line only | 24fps, micro-shake, grain, 85mm, camera almost static
+
+[e01_s14] 5s | keyframe: e01_s14.png | motion: Layla's hand rests on Amir's cheek | no dialogue, breath and room tone only | 24fps, micro-shake, grain, 50mm, camera almost static
+
+[e01_s15] 5s | keyframe: e01_s15.png | motion: Amir half-closes his eyes and takes a breath | no dialogue, breath and room tone only | 24fps, micro-shake, grain, 85mm, camera almost static
+
+--- SCENE 6 · 01:15–01:30 ---
+[e01_s16] 5s | keyframe: e01_s16.png | motion: Amir whispers to her face, eyes locked on hers | dialogue (ar-EG): «وأنا بحبك.» — lip-sync on this line only | 24fps, micro-shake, grain, 85mm, camera almost static
+
+[e01_s17] 5s | keyframe: e01_s17.png | motion: Amir's hand strokes Layla's hair from the top of her head | no dialogue, breath and room tone only | 24fps, micro-shake, grain, 50mm, camera almost static
+
+[e01_s18] 5s | keyframe: e01_s18.png | motion: Amir lowers his head toward her, face nearing her neck | no dialogue, breath and room tone only | 24fps, micro-shake, grain, 50mm, camera almost static
+
+--- SCENE 7 · 01:30–01:45 ---
+[e01_s19] 5s | keyframe: e01_s19.png | motion: Amir settles his whole weight on Layla, his shoulder in her neck, she lies still under him | no dialogue, breath and room tone only | 24fps, micro-shake, grain, 50mm, camera almost static
+
+[e01_s20] 5s | keyframe: e01_s20.png | motion: Layla's eyes closed, breathing through her mouth, cheek pressed into the pillow | no dialogue, breath and room tone only | 24fps, micro-shake, grain, 85mm, camera almost static
+
+[e01_s21] 5s | keyframe: e01_s21.png | motion: Layla's hand rests on Amir's back over the shirt, still | no dialogue, breath and room tone only | 24fps, micro-shake, grain, 50mm, camera almost static
+
+--- SCENE 8 · 01:45–02:00 ---
+[e01_s22] 5s | keyframe: e01_s22.png | motion: Amir's hand slides slowly along Layla's waist over the satin nightgown | no dialogue, breath and room tone only | 24fps, micro-shake, grain, 50mm, camera almost static
+
+[e01_s23] 5s | keyframe: e01_s23.png | motion: Layla's lips slightly parted, her breathing rising | no dialogue, breath and room tone only | 24fps, micro-shake, grain, 85mm, camera almost static
+
+[e01_s24] 5s | keyframe: e01_s24.png | motion: Layla's fingers grip the sheet | no dialogue, breath and room tone only | 24fps, micro-shake, grain, 50mm, camera almost static
+
+--- SCENE 9 · 02:00–02:15 ---
+[e01_s25] 5s | keyframe: e01_s25.png | motion: Layla's eyes open and drift up toward the ceiling | no dialogue, breath and room tone only | 24fps, micro-shake, grain, 85mm, camera almost static
+
+[e01_s26] 5s | keyframe: e01_s26.png | motion: the quiet room, Amir above Layla, the small bedside lamp | no dialogue, breath and room tone only | 24fps, micro-shake, grain, 35mm, camera almost static
+
+[e01_s27] 5s | keyframe: e01_s27.png | motion: Layla exhales a long breath through her mouth, face blank | no dialogue, breath and room tone only | 24fps, micro-shake, grain, 85mm, camera almost static
+
+--- SCENE 10 · 02:15–02:30 ---
+[e01_s28] 5s | keyframe: e01_s28.png | motion: Layla's hand tries to push lightly at Amir's shoulder | no dialogue, breath and room tone only | 24fps, micro-shake, grain, 50mm, camera almost static
+
+[e01_s29] 5s | keyframe: e01_s29.png | motion: Amir's arm tightens around Layla's waist and pulls her into him | no dialogue, breath and room tone only | 24fps, micro-shake, grain, 50mm, camera almost static
+
+[e01_s30] 5s | keyframe: e01_s30.png | motion: Layla closes her eyes again, her head sinks back into the pillow | no dialogue, breath and room tone only | 24fps, micro-shake, grain, 85mm, camera almost static
+
+--- SCENE 11 · 02:30–02:45 ---
+[e01_s31] 5s | keyframe: e01_s31.png | motion: Amir whispers into Layla's ear again | dialogue (ar-EG): «بحبك...» — lip-sync on this line only | 24fps, micro-shake, grain, 85mm, camera almost static
+
+[e01_s32] 5s | keyframe: e01_s32.png | motion: Amir's lips on Layla's shoulder, slow movement | no dialogue, breath and room tone only | 24fps, micro-shake, grain, 50mm, camera almost static
+
+[e01_s33] 5s | keyframe: e01_s33.png | motion: Layla's hand on the sheet goes slack, her fingers open | no dialogue, breath and room tone only | 24fps, micro-shake, grain, 50mm, camera almost static
+
+--- SCENE 12 · 02:45–03:00 ---
+[e01_s34] 5s | keyframe: e01_s34.png | motion: extreme close-up of Layla's eyes, looking up but seeing nothing | no dialogue, breath and room tone only | 24fps, micro-shake, grain, 85mm, camera almost static
+
+[e01_s35] 5s | keyframe: e01_s35.png | motion: Amir's hand resting still on Layla's waist, the sheet bunched under it | no dialogue, breath and room tone only | 24fps, micro-shake, grain, 50mm, camera almost static
+
+[e01_s36] 5s | keyframe: e01_s36.png | motion: wide shot of the quiet room, the bed, the lamp, both perfectly still | no dialogue, breath and room tone only | 24fps, micro-shake, grain, 35mm, camera almost static

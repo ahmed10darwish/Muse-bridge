@@ -1,0 +1,594 @@
+{
+  "episode": 1,
+  "title": "أمير وليلى — الحلقة الأولى",
+  "duration_sec": 180,
+  "theme": "حب ثقيل: هو بيحبها بزيادة وهي بتتعب من غير ما تقدر تقول",
+  "characters": [
+    "amir",
+    "layla"
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "t0": "00:00",
+      "t1": "00:15",
+      "title_ar": "عناق من ورا وهمس",
+      "shots": [
+        {
+          "id": "e01_s01",
+          "who": [
+            "amir",
+            "layla"
+          ],
+          "framing": "medium",
+          "lens": "50mm",
+          "emotion": "حنية",
+          "action": "أمير واقف ورا ليلى وحاطط دراعاته حوالين وسطها ببطء، وهي مسندة ضهرها عليه",
+          "line": "",
+          "emotion_en": "tenderness",
+          "action_en": "Amir stands behind Layla, arms wrapped slowly around her waist, his chest against her back"
+        },
+        {
+          "id": "e01_s02",
+          "who": [
+            "amir"
+          ],
+          "framing": "close",
+          "lens": "85mm",
+          "emotion": "حنان",
+          "action": "أمير بيقرّب بقّه من ودن ليلى وبيهمس",
+          "line": "بحبك أوي... تعرفي؟",
+          "emotion_en": "affection",
+          "action_en": "Amir brings his lips close to Layla's ear and whispers"
+        },
+        {
+          "id": "e01_s03",
+          "who": [
+            "layla"
+          ],
+          "framing": "close",
+          "lens": "85mm",
+          "emotion": "رضا",
+          "action": "ليلى واقفة بعينيها نص مغمضين وابتسامة صغيرة",
+          "line": "",
+          "emotion_en": "contentment",
+          "action_en": "Layla stands with half-closed eyes and a small smile"
+        }
+      ]
+    },
+    {
+      "scene": 2,
+      "t0": "00:15",
+      "t1": "00:30",
+      "title_ar": "أول بوسة",
+      "shots": [
+        {
+          "id": "e01_s04",
+          "who": [
+            "amir",
+            "layla"
+          ],
+          "framing": "medium",
+          "lens": "50mm",
+          "emotion": "تردد",
+          "action": "ليلى بتلف وشها ناحيته وهو بيبص في عينيها",
+          "line": "",
+          "emotion_en": "hesitation",
+          "action_en": "Layla turns her face toward him while he looks into her eyes"
+        },
+        {
+          "id": "e01_s05",
+          "who": [
+            "amir",
+            "layla"
+          ],
+          "framing": "close",
+          "lens": "85mm",
+          "emotion": "شوق",
+          "action": "أول بوسة، بطيئة، وشّين قريبين جداً",
+          "line": "",
+          "emotion_en": "longing",
+          "action_en": "a first slow kiss, faces very close"
+        },
+        {
+          "id": "e01_s06",
+          "who": [
+            "amir",
+            "layla"
+          ],
+          "framing": "close",
+          "lens": "50mm",
+          "emotion": "دفا",
+          "action": "إيد ليلى على رقبة أمير وهو رافع إيده على ضهرها",
+          "line": "",
+          "emotion_en": "warmth",
+          "action_en": "Layla's hand on Amir's neck, his hand on her back"
+        }
+      ]
+    },
+    {
+      "scene": 3,
+      "t0": "00:30",
+      "t1": "00:45",
+      "title_ar": "إيديه على وسطها وضحكتها",
+      "shots": [
+        {
+          "id": "e01_s07",
+          "who": [
+            "amir",
+            "layla"
+          ],
+          "framing": "medium",
+          "lens": "50mm",
+          "emotion": "أمان",
+          "action": "أمير بيمشي إيديه على وسطها من فوق القميص، وهي ميّالة لورا",
+          "line": "",
+          "emotion_en": "safety",
+          "action_en": "Amir's hands moving along her waist over the satin, she leans back into him"
+        },
+        {
+          "id": "e01_s08",
+          "who": [
+            "layla"
+          ],
+          "framing": "close",
+          "lens": "85mm",
+          "emotion": "ضحك",
+          "action": "ليلى بتضحك بضحكة خفيفة وراسها مايل لورا",
+          "line": "استنى بس...",
+          "emotion_en": "laughter",
+          "action_en": "Layla laughs a soft laugh, head tilted back"
+        },
+        {
+          "id": "e01_s09",
+          "who": [
+            "amir"
+          ],
+          "framing": "close",
+          "lens": "85mm",
+          "emotion": "انبهار",
+          "action": "أمير بيبص لها وابتسامة واسعة على وشه",
+          "line": "",
+          "emotion_en": "adoration",
+          "action_en": "Amir looks at her with a wide smile"
+        }
+      ]
+    },
+    {
+      "scene": 4,
+      "t0": "00:45",
+      "t1": "01:00",
+      "title_ar": "على السرير",
+      "shots": [
+        {
+          "id": "e01_s10",
+          "who": [
+            "amir",
+            "layla"
+          ],
+          "framing": "wide",
+          "lens": "35mm",
+          "emotion": "انجذاب",
+          "action": "الاتنين بيقعوا على السرير من الوقفة، الملاية بتتحرك حواليهم",
+          "line": "",
+          "emotion_en": "attraction",
+          "action_en": "both fall onto the bed from standing, the sheets move around them"
+        },
+        {
+          "id": "e01_s11",
+          "who": [
+            "amir",
+            "layla"
+          ],
+          "framing": "medium",
+          "lens": "50mm",
+          "emotion": "لهفة",
+          "action": "أمير فوق ليلى، ساند على ساعده، وشّه قريب من وشها",
+          "line": "",
+          "emotion_en": "eagerness",
+          "action_en": "Amir above Layla, propped on his forearm, his face close to hers"
+        },
+        {
+          "id": "e01_s12",
+          "who": [
+            "layla"
+          ],
+          "framing": "close",
+          "lens": "50mm",
+          "emotion": "خفقان",
+          "action": "شعر ليلى متفرّش على المخدّة، بتبص لفوق في عينيه",
+          "line": "",
+          "emotion_en": "heartbeat",
+          "action_en": "Layla's hair spread on the pillow, she looks up into his eyes"
+        }
+      ]
+    },
+    {
+      "scene": 5,
+      "t0": "01:00",
+      "t1": "01:15",
+      "title_ar": "«بحبك»",
+      "shots": [
+        {
+          "id": "e01_s13",
+          "who": [
+            "layla"
+          ],
+          "framing": "close",
+          "lens": "85mm",
+          "emotion": "حب",
+          "action": "ليلى بتبص في عينيه وبتحرّك شفايفها بهدوء",
+          "line": "بحبك.",
+          "emotion_en": "love",
+          "action_en": "Layla looks into his eyes and her lips form the word"
+        },
+        {
+          "id": "e01_s14",
+          "who": [
+            "layla",
+            "amir"
+          ],
+          "framing": "close",
+          "lens": "50mm",
+          "emotion": "حنيّة",
+          "action": "إيد ليلى بتحطّها على خد أمير",
+          "line": "",
+          "emotion_en": "tenderness",
+          "action_en": "Layla's hand rests on Amir's cheek"
+        },
+        {
+          "id": "e01_s15",
+          "who": [
+            "amir"
+          ],
+          "framing": "close",
+          "lens": "85mm",
+          "emotion": "ارتياح",
+          "action": "أمير بيغمض عينيه نص غمضة وبياخد نفس",
+          "line": "",
+          "emotion_en": "relief",
+          "action_en": "Amir half-closes his eyes and takes a breath"
+        }
+      ]
+    },
+    {
+      "scene": 6,
+      "t0": "01:15",
+      "t1": "01:30",
+      "title_ar": "«وأنا بحبك»",
+      "shots": [
+        {
+          "id": "e01_s16",
+          "who": [
+            "amir"
+          ],
+          "framing": "close",
+          "lens": "85mm",
+          "emotion": "صدق",
+          "action": "أمير بيهمس في وشها وهو باصص في عينيها",
+          "line": "وأنا بحبك.",
+          "emotion_en": "sincerity",
+          "action_en": "Amir whispers to her face, eyes locked on hers"
+        },
+        {
+          "id": "e01_s17",
+          "who": [
+            "amir",
+            "layla"
+          ],
+          "framing": "close",
+          "lens": "50mm",
+          "emotion": "حنان",
+          "action": "إيد أمير بتمشّي على شعر ليلى من فوق راسها",
+          "line": "",
+          "emotion_en": "gentleness",
+          "action_en": "Amir's hand strokes Layla's hair from the top of her head"
+        },
+        {
+          "id": "e01_s18",
+          "who": [
+            "amir",
+            "layla"
+          ],
+          "framing": "medium",
+          "lens": "50mm",
+          "emotion": "استسلام",
+          "action": "أمير بينزل راسه ناحيتها وشكله بيقرب من رقبتها",
+          "line": "",
+          "emotion_en": "surrender",
+          "action_en": "Amir lowers his head toward her, face nearing her neck"
+        }
+      ]
+    },
+    {
+      "scene": 7,
+      "t0": "01:30",
+      "t1": "01:45",
+      "title_ar": "بينام عليها",
+      "shots": [
+        {
+          "id": "e01_s19",
+          "who": [
+            "amir",
+            "layla"
+          ],
+          "framing": "medium",
+          "lens": "50mm",
+          "emotion": "ثقل",
+          "action": "أمير بينام بجسمه كله على ليلى وكتفه في رقبتها، هي ثابتة تحت منه",
+          "line": "",
+          "emotion_en": "weight",
+          "action_en": "Amir settles his whole weight on Layla, his shoulder in her neck, she lies still under him"
+        },
+        {
+          "id": "e01_s20",
+          "who": [
+            "layla"
+          ],
+          "framing": "close",
+          "lens": "85mm",
+          "emotion": "مضايقة",
+          "action": "ليلى مغمضة عينيها وبتتنفس من بقّها، وشّها متضغّط على المخدة",
+          "line": "",
+          "emotion_en": "discomfort",
+          "action_en": "Layla's eyes closed, breathing through her mouth, cheek pressed into the pillow"
+        },
+        {
+          "id": "e01_s21",
+          "who": [
+            "layla"
+          ],
+          "framing": "close",
+          "lens": "50mm",
+          "emotion": "تحمّل",
+          "action": "إيد ليلى على ضهر أمير من فوق القميص، ساكنة",
+          "line": "",
+          "emotion_en": "endurance",
+          "action_en": "Layla's hand rests on Amir's back over the shirt, still"
+        }
+      ]
+    },
+    {
+      "scene": 8,
+      "t0": "01:45",
+      "t1": "02:00",
+      "title_ar": "إيديه على جسمها وتنفسها",
+      "shots": [
+        {
+          "id": "e01_s22",
+          "who": [
+            "amir",
+            "layla"
+          ],
+          "framing": "close",
+          "lens": "50mm",
+          "emotion": "انشغال",
+          "action": "إيد أمير بتمشي ببطء على وسط ليلى من فوق قميص النوم",
+          "line": "",
+          "emotion_en": "absorption",
+          "action_en": "Amir's hand slides slowly along Layla's waist over the satin nightgown"
+        },
+        {
+          "id": "e01_s23",
+          "who": [
+            "layla"
+          ],
+          "framing": "close",
+          "lens": "85mm",
+          "emotion": "توتر",
+          "action": "شفايف ليلى مفتوحة شوية وتنفسها بيعلى",
+          "line": "",
+          "emotion_en": "tension",
+          "action_en": "Layla's lips slightly parted, her breathing rising"
+        },
+        {
+          "id": "e01_s24",
+          "who": [
+            "layla"
+          ],
+          "framing": "close",
+          "lens": "50mm",
+          "emotion": "قلق",
+          "action": "صوابع ليلى بتقبض على الملاية",
+          "line": "",
+          "emotion_en": "anxiety",
+          "action_en": "Layla's fingers grip the sheet"
+        }
+      ]
+    },
+    {
+      "scene": 9,
+      "t0": "02:00",
+      "t1": "02:15",
+      "title_ar": "عينها بتفتح وبتبص للسقف",
+      "shots": [
+        {
+          "id": "e01_s25",
+          "who": [
+            "layla"
+          ],
+          "framing": "close",
+          "lens": "85mm",
+          "emotion": "شرود",
+          "action": "عين ليلى بتفتح وبتطلع لفوق ناحية السقف",
+          "line": "",
+          "emotion_en": "distraction",
+          "action_en": "Layla's eyes open and drift up toward the ceiling"
+        },
+        {
+          "id": "e01_s26",
+          "who": [
+            "amir",
+            "layla"
+          ],
+          "framing": "wide",
+          "lens": "35mm",
+          "emotion": "هدوء",
+          "action": "الأوضة هادية، أمير فوق ليلى، اللمبة الصغيّرة جانب السرير",
+          "line": "",
+          "emotion_en": "calm",
+          "action_en": "the quiet room, Amir above Layla, the small bedside lamp"
+        },
+        {
+          "id": "e01_s27",
+          "who": [
+            "layla"
+          ],
+          "framing": "close",
+          "lens": "85mm",
+          "emotion": "إنهاك",
+          "action": "ليلى بتطلّع نفس طويل من بقّها، وشّها بارد",
+          "line": "",
+          "emotion_en": "exhaustion",
+          "action_en": "Layla exhales a long breath through her mouth, face blank"
+        }
+      ]
+    },
+    {
+      "scene": 10,
+      "t0": "02:15",
+      "t1": "02:30",
+      "title_ar": "بتحاول تزحزحه وهو بيشدّها",
+      "shots": [
+        {
+          "id": "e01_s28",
+          "who": [
+            "layla",
+            "amir"
+          ],
+          "framing": "close",
+          "lens": "50mm",
+          "emotion": "ضيق",
+          "action": "إيد ليلى بتحاول تزق كتف أمير بخفة",
+          "line": "",
+          "emotion_en": "distress",
+          "action_en": "Layla's hand tries to push lightly at Amir's shoulder"
+        },
+        {
+          "id": "e01_s29",
+          "who": [
+            "amir",
+            "layla"
+          ],
+          "framing": "close",
+          "lens": "50mm",
+          "emotion": "تملّك",
+          "action": "دراع أمير بيتشد حوالين وسط ليلى وبيسحبها عليه",
+          "line": "",
+          "emotion_en": "possessiveness",
+          "action_en": "Amir's arm tightens around Layla's waist and pulls her into him"
+        },
+        {
+          "id": "e01_s30",
+          "who": [
+            "layla"
+          ],
+          "framing": "close",
+          "lens": "85mm",
+          "emotion": "استسلام",
+          "action": "ليلى بتقفل عينيها تاني وراسها بترجع على المخدة",
+          "line": "",
+          "emotion_en": "resignation",
+          "action_en": "Layla closes her eyes again, her head sinks back into the pillow"
+        }
+      ]
+    },
+    {
+      "scene": 11,
+      "t0": "02:30",
+      "t1": "02:45",
+      "title_ar": "«بحبك» تاني من أمير",
+      "shots": [
+        {
+          "id": "e01_s31",
+          "who": [
+            "amir"
+          ],
+          "framing": "close",
+          "lens": "85mm",
+          "emotion": "طمأنينة",
+          "action": "أمير بيهمس في ودن ليلى من جديد",
+          "line": "بحبك...",
+          "emotion_en": "reassurance",
+          "action_en": "Amir whispers into Layla's ear again"
+        },
+        {
+          "id": "e01_s32",
+          "who": [
+            "amir",
+            "layla"
+          ],
+          "framing": "close",
+          "lens": "50mm",
+          "emotion": "دفا",
+          "action": "شفايف أمير على كتف ليلى بحركة بطيئة",
+          "line": "",
+          "emotion_en": "warmth",
+          "action_en": "Amir's lips on Layla's shoulder, slow movement"
+        },
+        {
+          "id": "e01_s33",
+          "who": [
+            "layla"
+          ],
+          "framing": "close",
+          "lens": "50mm",
+          "emotion": "فتور",
+          "action": "إيد ليلى على الملاية بترتخي وأصابعها بتتفتح",
+          "line": "",
+          "emotion_en": "fading",
+          "action_en": "Layla's hand on the sheet goes slack, her fingers open"
+        }
+      ]
+    },
+    {
+      "scene": 12,
+      "t0": "02:45",
+      "t1": "03:00",
+      "title_ar": "عينيها الفاضية وإيده على وسطها",
+      "shots": [
+        {
+          "id": "e01_s34",
+          "who": [
+            "layla"
+          ],
+          "framing": "close",
+          "lens": "85mm",
+          "emotion": "فراغ",
+          "action": "لقطة قريبة جداً لعين ليلى، بتبص لفوق بس مش شايفة حاجة",
+          "line": "",
+          "emotion_en": "emptiness",
+          "action_en": "extreme close-up of Layla's eyes, looking up but seeing nothing"
+        },
+        {
+          "id": "e01_s35",
+          "who": [
+            "amir",
+            "layla"
+          ],
+          "framing": "close",
+          "lens": "50mm",
+          "emotion": "ثقل",
+          "action": "إيد أمير ساكنة على وسط ليلى، الملاية تحتها متكوّمة",
+          "line": "",
+          "emotion_en": "stillness",
+          "action_en": "Amir's hand resting still on Layla's waist, the sheet bunched under it"
+        },
+        {
+          "id": "e01_s36",
+          "who": [
+            "amir",
+            "layla"
+          ],
+          "framing": "wide",
+          "lens": "35mm",
+          "emotion": "سكون",
+          "action": "لقطة واسعة للأوضة الهادية، السرير، اللمبة، والاتنين ثابتين",
+          "line": "",
+          "emotion_en": "silence",
+          "action_en": "wide shot of the quiet room, the bed, the lamp, both perfectly still"
+        }
+      ]
+    }
+  ]
+}

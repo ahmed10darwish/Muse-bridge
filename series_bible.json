@@ -1,0 +1,46 @@
+{
+  "series": "أمير وليلى",
+  "episode": 1,
+  "language": "ar-EG",
+  "format": { "aspect": "9:16", "resolution": "1080x1920", "fps": 24, "shot_sec": 5, "seed": 1127 },
+  "style": "Cinematic 35mm, shallow depth of field, natural skin texture with visible pores and subtle asymmetry, soft film grain, warm practical lighting, photorealistic. No text, no logos, no watermarks, no extra people, no crowds.",
+  "characters": {
+    "amir": {
+      "name_ar": "أمير",
+      "age": 42,
+      "height_cm": 183,
+      "build": "athletic, toned, broad shoulders",
+      "hair": "black hair swept back with a light touch of grey at the temples",
+      "beard": "short neatly trimmed beard",
+      "eyes": "dark brown",
+      "wardrobe": "dark charcoal linen shirt, sleeves rolled to the forearm, dark trousers",
+      "voice": "deep, warm, slow Egyptian Arabic male voice",
+      "seed": 1127,
+      "lock_en": "Amir, 42-year-old Egyptian man, 183cm, athletic toned build, black hair swept back with light grey at the temples, short neatly trimmed beard, dark brown eyes, dark charcoal linen shirt with sleeves rolled to the forearm, dark trousers, seed 1127"
+    },
+    "layla": {
+      "name_ar": "ليلى",
+      "age": 37,
+      "height_cm": 168,
+      "build": "slim, graceful",
+      "hair": "long straight black hair, soft and glossy",
+      "eyes": "honey brown",
+      "wardrobe": "cream satin nightgown with thin straps, knee length",
+      "voice": "soft, warm, slightly husky Egyptian Arabic female voice",
+      "seed": 1127,
+      "lock_en": "Layla, 37-year-old Egyptian woman, 168cm, slim graceful build, long straight glossy black hair, honey-brown eyes, cream satin knee-length nightgown with thin straps, seed 1127"
+    }
+  },
+  "location": {
+    "name_ar": "أوضة نوم دافية",
+    "light": "single 2700K bedside lamp, warm shadows",
+    "set": "dark wood headboard, beige linen sheets, sheer curtain, small wooden nightstand",
+    "lock_en": "warm bedroom at night, single 2700K bedside lamp, dark wood headboard, beige linen sheets, sheer curtain, soft shadows"
+  },
+  "rules": [
+    "Copy character description and seed VERBATIM from this file. Never improvise a face.",
+    "Same wardrobe and same hair for each character in every shot.",
+    "No text, no logos, no extra people.",
+    "No nudity. Intimacy is shown through faces, hands, breath and framing only."
+  ]
+}
